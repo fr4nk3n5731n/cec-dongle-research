@@ -76,6 +76,7 @@
 | Anker         | PowerExpand+ 5-in-1 USB C Ethernet Hub                                                          | A8338  | [?](#legend_qst)                               | USB-C           | HDMI, 3x USB-A, 1Gb/s RJ45                             | ❌                  | ![A8338](images/anker_not-a8312.jpeg)               | [TBD](#legend_tbd)                 | - |
 | Anker         | PowerExpand+ USB-C to HDMI Adapter                                                              | A8312                 | [?](#legend_qst)                               | USB-C           | HDMI                                                   | ❌                  | ![A8312](images/anker_a8312.jpeg)                       | [TBD](#legend_tbd)                 | - |
 | Cable Matters | 48Gpbs USB C to HDMI 2.1 Adapter (USB C HDMI Adapter) for 4K 120Hz and 8K 60Hz HDR              | 201388                | [?](#legend_qst)                               | USB-C           | HDMI 2.1                                               | ❌                  | ![cablematters_201388](images/cablematters_201388.jpeg) | 4k120 Steam Deck, Framework 14 AMD | - |
+| Belkin | USB-C to HDMI + Charge Adapter              | AVC002                | [?](#legend_qst)                               | USB-C           | HDMI, USB-C PD IN                                               | ❌  | ![belkin_avc002](images/belkin_avc002.jpeg) | 4k60 Steam Deck, Framework 14 AMD | registers a CEC device but fails to send/receive commands, likely due to a missing trace for HDMI pin 13 |
 
 ---
 <a id="cableadapter"></a>
