@@ -1,12 +1,12 @@
 # Devices/Dongles Tested
 
 ## Table of Content
+
 * [Legend](#legend) : explanation of special symbols used in the table
 * [Test Devices](#test_devices) : devices used for testing functionality
 * [USB-C to HDMI](#usbctohdmi) : USB-C to HDMI dongles
 * [USB-C Dock](#usbcdock) : USB-C to multiple different downstream ports, commonly referred to as "docks" or "hubs"
 * [DP to HDMI adapters](#cableadapter) : DisplayPort (DP) to HDMI adapters/adapter cables
-
 
 > [!TIP]
 >
@@ -32,32 +32,36 @@
 ---
 
 <a id="test_device_deck"></a>
+
 ## Test devices
+
 **Steam Deck**
-- Variants: LCD, OLED (unless specified otherwise)
+* Variants: LCD, OLED (unless specified otherwise)
 
 <a id="test_device_framework"></a>
 **Framework 14 AMD**
-- OS: Arch Linux
-- USB: USB4
-- CPU: AMD Ryzen 5 7640U
-- GPU: AMD Radeon 760M
+* OS: Arch Linux
+* USB: USB4
+* CPU: AMD Ryzen 5 7640U
+* GPU: AMD Radeon 760M
 
 <a id="test_device_usb4_dock_ab"></a>
 **Amazon Basics Thunderbolt 4/USB 4 Pro Docking Station**
-- Uplink: 40Gb/s USB-C 4.0
-- Downstream USB-C: 2x USB-C 40Gb/s
-- NIC: 1x 2.5Gb/s LAN
-- USB-A: 3x USB 10Gb/s
-- HDMI: HDMI 2.1
-- Does **not** support CEC on its own, but can be used to test and verify the functionality of external USB-C to HDMI adapters
+* Uplink: 40Gb/s USB-C 4.0
+* Downstream USB-C: 2x USB-C 40Gb/s
+* NIC: 1x 2.5Gb/s LAN
+* USB-A: 3x USB 10Gb/s
+* HDMI: HDMI 2.1
+* Does **not** support CEC on its own, but can be used to test and verify the functionality of external USB-C to HDMI adapters
 
 <a id="test_device_lenovo_m720q"></a>
 **Lenovo ThinkCentre M720q**
-- OS: Arch Linux
+* OS: Arch Linux
 
 ---
+
 ## USB-C Dongles
+
 <a id="usbctohdmi"></a>
 
 ### USB-C to HDMI - working
@@ -70,41 +74,48 @@
 
 ### USB-C to HDMI - non-working
 
-| Manufacturer  | Name                                                                               | Model  | IC                                             | Host Connection | Downstream Connections                         | Supports CEC       | Picture                                                 | Max Res & Hz                       | Notes                                                                                                    |
-|---------------|------------------------------------------------------------------------------------|--------|------------------------------------------------|-----------------|------------------------------------------------|--------------------|---------------------------------------------------------|------------------------------------|----------------------------------------------------------------------------------------------------------|
-| TUTUO         | N/A                                                                                | N/A    | [?](#legend_qst)                               | USB-C           | USB-C PD IN, HDMI, USB-A 3.0                   | ❌                  | ![tutuo_3in1](images/tutuo_3in1.jpeg)                   | [?](#legend_qst)                   | -                                                                                                        |
-| Anker         | PowerExpand 6-in-1-USB-C PD Ehternet Hub                                           | A8365  | [?](#legend_qst)                               | USB-C           | USB-C PD IN, HDMI, USB-C 5Gb/s, 2x USB-A 5Gb/s | ❌                  | ![A8365](images/anker_a8365.jpeg)                       | [TBD](#legend_tbd)                 | -                                                                                                        |
-| Anker         | PowerExpand+ 5-in-1 USB C Ethernet Hub                                             | A8338  | [?](#legend_qst)                               | USB-C           | HDMI, 3x USB-A, 1Gb/s RJ45                     | ❌                  | ![A8338](images/anker_not-a8312.jpeg)                   | [TBD](#legend_tbd)                 | -                                                                                                        |
-| Anker         | PowerExpand+ USB-C to HDMI Adapter                                                 | A8312  | [?](#legend_qst)                               | USB-C           | HDMI                                           | ❌                  | ![A8312](images/anker_a8312.jpeg)                       | [TBD](#legend_tbd)                 | -                                                                                                        |
-| Cable Matters | 48Gpbs USB C to HDMI 2.1 Adapter (USB C HDMI Adapter) for 4K 120Hz and 8K 60Hz HDR | 201388 | [?](#legend_qst)                               | USB-C           | HDMI 2.1                                       | ❌                  | ![cablematters_201388](images/cablematters_201388.jpeg) | 4k120 Steam Deck, Framework 14 AMD | -                                                                                                        |
-| Belkin        | USB-C to HDMI + Charge Adapter                                                     | AVC002 | [?](#legend_qst)                               | USB-C           | HDMI, USB-C PD IN                              | ❌  | ![belkin_avc002](images/belkin_avc002.jpeg)             | 4k60 Steam Deck, Framework 14 AMD  | registers a CEC device but fails to send/receive commands, likely due to a missing trace for HDMI pin 13 |
-| -             | -                                                                                  | -      | [?](#legend_qst)                               | USB-C           | -                                              | ❌  | -                                                       | -                                  | -                                                                                                        |
-
+| Manufacturer  | Name                                                                               | Model      | IC                                                      | Host Connection | Downstream Connections                         | Supports CEC | Picture                                                 | Max Res & Hz                       | Notes                                                                                                    |
+|---------------|------------------------------------------------------------------------------------|------------|---------------------------------------------------------|-----------------|------------------------------------------------|--------------|---------------------------------------------------------|------------------------------------|----------------------------------------------------------------------------------------------------------|
+| TUTUO         | N/A                                                                                | N/A        | [?](#legend_qst)                                        | USB-C           | USB-C PD IN, HDMI, USB-A 3.0                   | ❌            | ![tutuo_3in1](images/tutuo_3in1.jpeg)                   | [?](#legend_qst)                   | -                                                                                                        |
+| Anker         | PowerExpand 6-in-1-USB-C PD Ehternet Hub                                           | A8365      | [?](#legend_qst)                                        | USB-C           | USB-C PD IN, HDMI, USB-C 5Gb/s, 2x USB-A 5Gb/s | ❌            | ![A8365](images/anker_a8365.jpeg)                       | [TBD](#legend_tbd)                 | -                                                                                                        |
+| Anker         | PowerExpand+ 5-in-1 USB C Ethernet Hub                                             | A8338      | [?](#legend_qst)                                        | USB-C           | HDMI, 3x USB-A, 1Gb/s RJ45                     | ❌            | ![A8338](images/anker_not-a8312.jpeg)                   | [TBD](#legend_tbd)                 | -                                                                                                        |
+| Anker         | PowerExpand+ USB-C to HDMI Adapter                                                 | A8312      | [?](#legend_qst)                                        | USB-C           | HDMI                                           | ❌            | ![A8312](images/anker_a8312.jpeg)                       | [TBD](#legend_tbd)                 | -                                                                                                        |
+| Cable Matters | 48Gpbs USB C to HDMI 2.1 Adapter (USB C HDMI Adapter) for 4K 120Hz and 8K 60Hz HDR | 201388     | [?](#legend_qst)                                        | USB-C           | HDMI 2.1                                       | ❌            | ![cablematters_201388](images/cablematters_201388.jpeg) | 4k120 Steam Deck, Framework 14 AMD | -                                                                                                        |
+| Belkin        | USB-C to HDMI + Charge Adapter                                                     | AVC002     | [?](#legend_qst)                                        | USB-C           | HDMI, USB-C PD IN                              | ❌            | ![belkin_avc002](images/belkin_avc002.jpeg)             | 4k60 Steam Deck, Framework 14 AMD  | registers a CEC device but fails to send/receive commands, likely due to a missing trace for HDMI pin 13 |
+| StarTech      | USB-C to HDMI Adapter with Charge Port                                             | CDP2HDUCPW | Parade PS176 (DP to HDMI), VIA/VLI VL100 (USB-C DP-alt) | USB-C           | HDMI 2.0, USB-C PD IN                          | ❌            | ![startech_cdp2hducpw](images/startech_cdp2hducpw.jpeg) | 4k60 Framework 14 AMD              | registers a CEC device but fails to send/receive commands                                                |
+| -             | -                                                                                  | -          | -                                                       | -               | -                                              | ❌            | -                                                       | -                                  | -                                                                                                        |
 ---
 <a id="cableadapter"></a>
+
 ## DP to HDMI adapters
+
 ### DP to HDMI adapters - working
+
 | Manufacturer | Name                                       | Model | IC                                             | Host Connection | Downstream Connections | Supports CEC       | Picture                                      | Max Res & Hz       | Notes                                                                                                                             |
 |--------------|--------------------------------------------|-------|------------------------------------------------|-----------------|------------------------|--------------------|----------------------------------------------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------|
 | UGREEN       | UGREEN 8K 60Hz Displayport to HDMI Adapter | DP134 | [?](#legend_qst)     | DP 1.4          | HDMI 2.1               | 🟢 | ![sabrent_ds-sd6p](images/ugreen_dp134.jpeg) | [TBD](#legend_tbd) | Seems to crash or at least freeze the GPU driver on the Framework when using the Framework DP gen 2 module. Works fine with M720q |
 | -            | -                                          | -     | [?](#legend_qst)     | -               | -                      | 🟢 | -                                            | -                  | -                                                                                                                                 |
 
 ### DP to HDMI adapters - non-working
+
 | Manufacturer | Name | Model | IC | Host Connection | Downstream Connections | Supports CEC | Picture | Max Res & Hz | Notes |
 |--------------|------|-------|----|-----------------|------------------------|--------------|---------|--------------|-------|
 | -            | -    | -     | -  | -               | -                      | -            | -       | -            | -     |
 
-
 ---
 <a id="usbcdock"></a>
+
 ## USB-C Docks
+
 ### USB-C Dock - working
+
 | Manufacturer | Name                       | Model | IC                  | Host Connection | Downstream Connections                                           | Supports CEC    | Picture                         | Max Res & Hz    | Notes                                        |
 |--------------|----------------------------|-------|---------------------|-----------------|------------------------------------------------------------------|-----------------|---------------------------------|-----------------|----------------------------------------------|
 | Valve        | Steam Deck Docking Station | 2001  | [TBD](#legend_tbd)  | USB-C | HDMI 2.0, Displayport 1.4, USB-C PD In, 3x USB-A 3.1, 1Gb/s RJ45 | 🟢* (HDMI only) | ![2001](images/valve_2001.jpeg) | 4k60 Steam Deck | *=HDMI only, DP + `UGREEN DP134` didn't work |
 | -            | -                          | -     | [?](#legend_qst) | - | -                                                                | 🟢 | -                               | -               | -                                            |
 
 ### USB-C Dock - non-working
+
 | Manufacturer  | Name                                                                                            | Model                 | IC                | Host Connection | Downstream Connections                                                                                                                                                             | Supports CEC          | Picture                                                               | Max Res & Hz                          | Notes                                                                                                                                           |
 |---------------|-------------------------------------------------------------------------------------------------|-----------------------|-------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|-----------------------------------------------------------------------|---------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
 | Amazon Basics | Thunderbolt 4/USB 4 Pro Docking Station                                                         | B0CPT929ZH / DBD1336  | [TBD](#legend_tbd) | USB-C 40Gb/s    | HDMI 2.1, 3x USB-A 10Gb/s, 2x USB-C 40Gb/s, 1Gb/s RJ45                                                                                                                             | ❌                     | ![DBD1336](images/amazonbasics_dbd1336.jpeg)                          | 4k120 Framework 14 AMD, Steam Deck    | -                                                                                                                                               |
@@ -120,5 +131,6 @@
 | -             | -                                                                                               | -                     | [?](#legend_qst) | USB-C           | -                                                                                                                                                                                  | ❌ | -                                                                     | -                                     | - |
 
 ### USB-C Dock - untested (for docks I plan on testing)
+
 | Manufacturer  | Name                                                               | Model                | IC               | Host Connection | Downstream Connections                                                             | Supports CEC                                                             | Picture                                               | Max Res & Hz                       | Notes                                                                                                                                                            |
 |---------------|--------------------------------------------------------------------|----------------------|------------------|-----------------|------------------------------------------------------------------------------------|--------------------------------------------------------------------------|-------------------------------------------------------|------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
