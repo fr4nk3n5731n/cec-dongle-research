@@ -7,6 +7,7 @@
 * [USB-C to HDMI](#usbctohdmi) : USB-C to HDMI dongles
 * [USB-C Dock](#usbcdock) : USB-C to multiple different downstream ports, commonly referred to as "docks" or "hubs"
 * [DP to HDMI adapters](#cableadapter) : DisplayPort (DP) to HDMI adapters/adapter cables
+* [Contributing and Credits](#contributing_and_credits) : Information on how to contribute and credits for those who helped the project
 
 > [!TIP]
 >
@@ -66,11 +67,12 @@
 
 ### USB-C to HDMI - working
 
-| Manufacturer | Name                                                  | Model            | IC                                             | Host Connection | Downstream Connections | Supports CEC | Picture                                                             | Max Res & Hz                                      | Notes                                                                                                  |
-|--------------|-------------------------------------------------------|------------------|------------------------------------------------|-----------------|------------------------|--------------|---------------------------------------------------------------------|---------------------------------------------------|--------------------------------------------------------------------------------------------------------|
-| CLUB3D       | USB 3.1 Type C to HDMI 2.0 UHD 4K 60HZ Active Adapter | CAC-2504         | [?](#legend_qst)                               | USB-C           | HDMI 2.0               | 🟢*          | ![club3d_cac-2504](images/club3d_cac-2504.jpeg)                     | 4k120 Framework 14 AMD, 1080p120; 4k30 Steam Deck | *A new version `rev a` does NOT support CEC while retaining the exact same model name and product code |
-| StarTech     | USB-C to HDMI Adapter                                 | 112B-USBC-HDMI21 | VL103 (USB-DP_with_Aux), PS196 (CEC Tunneling) | USB-C           | HDMI 2.1               | 🟢           | ![startech_112B-USBC-HDMI21](images/startech_112B-USBC-HDMI21.jpeg) | 4k120 Steam Deck, Framework 14 AMD                | -                                                                                                      |
-| -            | -                                                     | -                | -                                              | USB-C           | -                      | 🟢           | -                                                                   | -                                                 | -                                                                                                      |
+| Manufacturer | Name                                                  | Model            | IC                                             | Host Connection | Downstream Connections | Supports CEC | Picture                                                             | Max Res & Hz                                      | Notes                                                                                                                                                                                                    |
+|--------------|-------------------------------------------------------|------------------|------------------------------------------------|-----------------|------------------------|--------------|---------------------------------------------------------------------|---------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| CLUB3D       | USB 3.1 Type C to HDMI 2.0 UHD 4K 60HZ Active Adapter | CAC-2504         | [?](#legend_qst)                               | USB-C           | HDMI 2.0               | 🟢*          | ![club3d_cac-2504](images/club3d_cac-2504.jpeg)                     | 4k120 Framework 14 AMD, 1080p120; 4k30 Steam Deck | *A new version `rev a` does NOT support CEC while retaining the exact same model name and product code                                                                                                   |
+| StarTech     | USB-C to HDMI Adapter                                 | 112B-USBC-HDMI21 | VL103 (USB-DP_with_Aux), PS196 (CEC Tunneling) | USB-C           | HDMI 2.1               | 🟢           | ![startech_112B-USBC-HDMI21](images/startech_112B-USBC-HDMI21.jpeg) | 4k120 Steam Deck, Framework 14 AMD                | -                                                                                                                                                                                                        |
+| Apple        | USB-C Digital AV Multiport Adapter                    | A2119                | -                                              | USB-C           | HDMI 2.0               | 🟢           | ![apple_a2119](images/apple_a2119.jpeg)                             | 4k60 Steam Deck, Framework 14 AMD                 | There are reports of charging issues with HDR enabled (could not confirm during testing) and issues when having other CEC playback devices (could not verify due to lack of HDMI holes/playback devices). |
+| -            | -                                                     | -                | -                                              | USB-C           | -                      | 🟢           | -                                                                   | -                                                 | -                                                                                                                                                                                                        |
 
 ### USB-C to HDMI - non-working
 
@@ -136,3 +138,16 @@
 
 | Manufacturer  | Name                                                               | Model                | IC               | Host Connection | Downstream Connections                                                             | Supports CEC                                                             | Picture                                               | Max Res & Hz                       | Notes                                                                                                                                                            |
 |---------------|--------------------------------------------------------------------|----------------------|------------------|-----------------|------------------------------------------------------------------------------------|--------------------------------------------------------------------------|-------------------------------------------------------|------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+---
+
+<a id="contributing_and_credits"></a>
+
+## Contributing and Credits
+
+If you want to contribute, please refer to [CONTRIBUTING.md](CONTRIBUTING.md) for a rough guideline on how to do it.
+Feel free to ask for help if there is something you don't understand or if you need help with your contribution!
+
+If you don't want to be credited here, just say so in your issue/pull request.
+
+A great many thanks to the glorious folks who aided in expanding the dataset!
