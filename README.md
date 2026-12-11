@@ -37,10 +37,12 @@
 ## Test devices
 
 **Steam Deck**
+
 * Variants: LCD, OLED (unless specified otherwise)
 
 <a id="test_device_framework"></a>
 **Framework 14 AMD**
+
 * OS: Arch Linux
 * USB: USB4
 * CPU: AMD Ryzen 5 7640U
@@ -48,6 +50,7 @@
 
 <a id="test_device_usb4_dock_ab"></a>
 **Amazon Basics Thunderbolt 4/USB 4 Pro Docking Station**
+
 * Uplink: 40Gb/s USB-C 4.0
 * Downstream USB-C: 2x USB-C 40Gb/s
 * NIC: 1x 2.5Gb/s LAN
@@ -57,6 +60,7 @@
 
 <a id="test_device_lenovo_m720q"></a>
 **Lenovo ThinkCentre M720q**
+
 * OS: Arch Linux
 
 ---
@@ -87,8 +91,9 @@
 | StarTech      | USB-C to HDMI Adapter with Charge Port                                            | CDP2HDUCPW           | Parade PS176 (DP to HDMI), VIA/VLI VL100 (USB-C DP-alt)            | USB-C           | HDMI 2.0, USB-C PD IN                          | ❌            | ![startech_cdp2hducpw](images/startech_cdp2hducpw.jpeg)                     | 4k60 Framework 14 AMD              | registers a CEC device but fails to send/receive commands                                                                   |
 | StarTech      | USB-C HDMI 4K / VGA Adapter                                                       | 122-USBC-HDMI-4K-VGA | ITE IT6564FN (DP to HDMI and VGA), VIA/VLI VL103-Q4 (USB-C DP-alt) | USB-C           | HDMI 2.0, VGA, 3.5mm Audio, USB-C PD IN        | ❌            | ![startech_122-usbc-hdmi-4k-vga](images/startech_122-usbc-hdmi-4k-vga.jpeg) | 4k60 Framework 14 AMD              | -                                                                                                                           |
 | StarTech      | USB-C to HDMI Adapter                                                             | USBC-HDMI-CDP2HD4K60 | analogix ANX7517                                                          | USB-C           | HDMI 2.0                                       | ❌            | ![startech_usbc-hdmi-cdp2hd4k60](images/startech_usbc-hdmi-cdp2hd4k60.jpeg) | 4k60 Framework 14 AMD              | registers a CEC device but fails to send/receive commands. There appears to be an older variant with the same model number. |
-| CLUB3D        | USB‑C® to HDMI™ 2.1 Adapter 8K60Hz                                                | CAC-2505             | VMM7100                                                            | USB-C           | HDMI 2.1                                       | ❌            | ![club3d_cac-2505](images/club3d_cac-2505.jpeg)                             | [?](#legend_qst)                   | product page says "CEC capability can be enabled through a firmware update". Need to reach out to support@club-3d.com to get the firmware update. On firmware 7.01.124, Linux shows a `/dev/cec*` device, but it doesn't work. On firmware 7.02.116, Linux prints a [warning in `typec_altmode_update_active`](https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/tree/drivers/usb/typec/class.c?h=v6.18.66#n311), and no `/dev/cec*` device is created. |
+| CLUB3D        | USB‑C® to HDMI™ 2.1 Adapter 8K60Hz                                                | CAC-2505             | VMM7100                                                            | USB-C           | HDMI 2.1                                       | ❌            | ![club3d_cac-2505](images/club3d_cac-2505.jpeg)                             | [?](#legend_qst)                   | product page says "CEC capability can be enabled through a firmware update". Need to reach out to <support@club-3d.com> to get the firmware update. On firmware 7.01.124, Linux shows a `/dev/cec*` device, but it doesn't work. On firmware 7.02.116, Linux prints a [warning in `typec_altmode_update_active`](https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/tree/drivers/usb/typec/class.c?h=v6.18.66#n311), and no `/dev/cec*` device is created. |
 | -             | -                                                                                 | -                    | -                                                                  | -               | -                                              | ❌            | -                                                                           | -                                  | -                                                                                                                           |
+
 ---
 <a id="cableadapter"></a>
 
@@ -151,4 +156,6 @@ Feel free to ask for help if there is something you don't understand or if you n
 
 If you don't want to be credited here, just say so in your issue/pull request.
 
-A great many thanks to the glorious folks who aided in expanding the dataset!
+A great many thanks to the glorious folks who aided in expansion of the dataset!
+
+* [jfly](https://github.com/jfly) (github) - contributing results for `CLUB3D CAC-2505` and `CLUB3D CAC-2504 rev a`
